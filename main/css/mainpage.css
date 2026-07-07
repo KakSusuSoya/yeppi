@@ -1,0 +1,1713 @@
+
+/* --- Google Font Import --- */
+@import url('https://fonts.googleapis.com/css2?family=Koh+Santepheap:wght@300;400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Kaushan+Script&display=swap');
+
+/* Reset and Base Layout */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    position: relative;
+    background-color: #121517; 
+    overflow-x: hidden;
+	
+}
+
+
+/* --- NAVIGATION BAR --- */
+.navbar {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    padding-top: 2rem;
+    opacity: 0;
+    animation: fadeDown 1s cubic-bezier(0.25, 1, 0.5, 1) 0.2s forwards;
+}
+
+.nav-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 4rem;
+}
+
+.nav-logo {
+    height: 45px;
+    width: auto;
+}
+
+.nav-links {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.nav-btn {
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.8);
+    font-family: 'Koh Santepheap', serif;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    padding: 0.6rem 2rem;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 50px;
+    background-color: transparent;
+    transition: all 0.3s ease;
+}
+
+.nav-btn:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+    border-color: rgba(255, 255, 255, 0.4);
+}
+
+.nav-divider {
+    max-width: 1320px;
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.1);
+    margin: 1.5rem auto 0 auto;
+}
+
+/* --- HERO SECTION (FIXED CONTAINER) --- */
+.hero-section {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    
+    /* Sets a baseline screen frame height */
+    min-height: 130vh; 
+    
+    /* Background photo lives directly in this structural element container */
+    background: url('bggg.png') no-repeat center top / cover;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.hero-content {
+    max-width: 1400px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 6rem 4rem 10rem 4rem; /* Safe padding keeps elements clean of text collisions */
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* Subtitle: HELLO. I AM */
+.hero-sub {
+    font-family: 'Koh Santepheap', serif;
+    font-size: 1.7rem;
+    color: rgba(255, 255, 255, 0.9);
+    font-weight: 400;
+    letter-spacing: 2px;
+    margin-top: -10rem; /* Tambahkan baris ini untuk menarik teks ke atas */
+    margin-bottom: 0.5rem;
+    opacity: 0;
+    animation: fadeInUp 1s cubic-bezier(0.25, 1, 0.5, 1) 0.5s forwards;
+}
+
+
+
+/* Name Title: AYSHA FARIHAH */
+.hero-title {
+    font-family: 'Kaushan Script', cursive;
+    font-size: 5.5rem; 
+    line-height: 1.1;
+    color: #E2E8F0;
+    font-weight: 400;
+    letter-spacing: -1px;
+    margin-bottom: 2rem;
+    opacity: 0;
+    animation: fadeInUp 1.2s cubic-bezier(0.25, 1, 0.5, 1) 0.8s forwards;
+}
+
+/* HIRE ME Button */
+.hire-btn {
+    display: inline-block;
+    align-self: flex-start; /* Keeps button bound nicely to content boundaries */
+    text-decoration: none;
+    font-family: 'Koh Santepheap', serif;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    color: rgba(255, 255, 255, 0.9);
+    background-color: #121201; 
+    padding: 0.75rem 3.5rem;
+    border: 1px solid rgba(255, 255, 255, 0.3); 
+    border-radius: 50px;
+    transition: all 0.3s ease;
+    opacity: 0;
+    animation: fadeInUp 1s cubic-bezier(0.25, 1, 0.5, 1) 1.2s forwards;
+}
+
+.hire-btn:hover {
+    background-color: #242403;
+    border-color: rgba(255, 255, 255, 0.6);
+}
+
+/* --- BRANDING SECTION (BE KIND, BE MIND) --- */
+.branding-section {
+    position: relative;
+    z-index: 3; 
+    width: 100%;
+    
+    /* Takes up a full screen height when scrolling */
+    min-height: 90vh; 
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #121517; 
+    
+    /* Vertical padding keeps content balanced away from section cuts */
+    padding: 12rem 2rem; 
+}
+
+.grain-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+    filter: invert(1);
+    mix-blend-mode: color-burn; 
+    opacity: 0.10; 
+    pointer-events: none; 
+    z-index: 10; 
+}
+
+.branding-container {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: -0.75rem; 
+}
+
+.motto-text {
+    font-family: 'Koh Santepheap', serif;
+    font-size: 1.5rem;
+    color: rgba(226, 232, 240, 0.75); 
+    letter-spacing: 2px;
+    white-space: nowrap;
+    text-transform: uppercase;
+}
+
+.logo-glow-wrapper {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 260px;
+    height: 160px;
+}
+
+.glow-effect {
+    position: absolute;
+    width: 180px;
+    height: 110px;
+    background: rgba(255, 255, 255, 0.06); 
+    border-radius: 50%;
+    filter: blur(35px); 
+    z-index: 1;
+    pointer-events: none;
+}
+
+.center-logo {
+    position: relative;
+    z-index: 2;
+    height: 100px; 
+    width: auto;
+    display: block;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+/* --- ABOUT ME SECTION --- */
+.about-section {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    min-height: 100vh;
+    background-color: #121517; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 8rem 4rem;
+}
+
+.about-container {
+    max-width: 1300px;
+    width: 100%;
+    margin: 0 auto;
+    display: grid;
+    /* Profile (Left), Vertical Divider (Center), Text (Right) */
+    grid-template-columns: 1.1fr 0.3fr 1.3fr;
+    align-items: center;
+    gap: 2rem;
+}
+
+/* --- LEFT COLUMN: PROFILE FRAME & GLOW --- */
+.about-left {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile-glow-wrapper {
+    position: relative;
+    /* Mengubah glow menjadi hijau #515D3C dengan opasitas 0.4 agar warna hijaunya tetap terlihat jelas namun lembut */
+    filter: drop-shadow(-30px 25px 40px rgba(81, 93, 60, 0.6));
+}
+
+.profile-frame {
+    width: 340px;
+    height: 440px;
+    background-color: #2a2f32; 
+    border-top-left-radius: 120px;
+    border-top-right-radius: 120px;
+    border-bottom-left-radius: 4px;
+    border-bottom-right-radius: 4px;
+    overflow: hidden;
+}
+
+.profile-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* --- CENTER COLUMN: VERTICAL LINE STEPPER --- */
+.about-divider-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+    min-height: 400px;
+    justify-content: center;
+}
+
+.divider-line {
+    width: 1px;
+    flex-grow: 1;
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+.divider-text {
+    font-family: 'Koh Santepheap', serif;
+    font-size: 0.8rem;
+    color: rgba(255, 255, 255, 0.4);
+    letter-spacing: 3px;
+    writing-mode: vertical-rl; 
+    transform: rotate(180deg); 
+    margin: 2rem 0;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+
+/* --- SCROLL REVEAL BASE STYLES --- */
+.scroll-reveal {
+    opacity: 0;
+    transform: translateY(30px); 
+    transition: opacity 1.2s cubic-bezier(0.25, 1, 0.5, 1), 
+                transform 1.2s cubic-bezier(0.25, 1, 0.5, 1);
+    will-change: opacity, transform;
+}
+
+.scroll-reveal.active {
+    opacity: 1;
+    transform: translateY(0); 
+}
+
+/* --- CONTENT HEADERS (DIKECILKAN AGAR FIT SEJAJAR GARIS NAVBAR) --- */
+.projects-container {
+    width: 88%; /* Diubah dari 100% menjadi 88% agar sejajar sempurna dengan .nav-thin-line */
+    max-width: 1400px; /* Batas lebar maksimal disamakan dengan navbar & garis */
+    margin: 0 auto; /* Memaksa seluruh konten berada di tengah halaman */
+    padding: 40px 0px 100px 0px; /* Padding kiri-kanan dinolkan karena lebar kontainer sudah dikunci */
+    text-align: center;
+}
+
+.main-title {
+    font-size: 2.8rem;
+    font-weight: 400;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+	font-family: 'Kaushan Script', cursive;
+}
+
+.title-thin-line {
+    width: 100%;
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.1);
+    margin-bottom: 40px;
+}
+
+/* --- FILTER ROUNDED BUTTONS --- */
+.filter-wrapper {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 60px;
+}
+
+.filter-btn {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: rgba(255, 255, 255, 0.7);
+    padding: 10px 24px;
+    font-family: inherit;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.filter-btn:hover, .filter-btn.active {
+    color: #ffffff;
+    border-color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.05);
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.3); /* Efek Menyala / Light Up */
+    transform: translateY(-2px);
+}
+
+/* --- GALLERY GRID STYLES (12 BLOCKS dengan GAP YANG LEBIH RAPAT) --- */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px; /* Sedikit dikecilkan dari 40px agar ukuran kotak card lebih fit */
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.card-inner {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    border: 1px solid rgba(255, 255, 255, 0.2); /* Thin White Stroke */
+    background-color: rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    cursor: pointer;
+    position: relative;
+    transition: border-color 0.3s ease;
+}
+
+.card-inner:hover {
+    border-color: rgba(255, 255, 255, 0.8);
+}
+
+.project-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.card-inner:hover .project-img {
+    transform: scale(1.04);
+}
+
+/* Placeholder box style if images aren't present yet */
+.img-placeholder {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(45deg, rgba(255,255,255,0.02), rgba(255,255,255,0.05));
+}
+
+.project-name {
+    margin-top: 15px;
+    font-size: 0.85rem;
+    letter-spacing: 2px;
+    color: rgba(255, 255, 255, 0.7);
+    text-transform: uppercase;
+}
+
+.projects-container h1 {
+	color: #ffffff;
+}
+/* --- LIGHTBOX POPUP --- */
+.lightbox {
+    display: none;
+    position: fixed;
+    z-index: 10000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(10, 12, 15, 0.95);
+    backdrop-filter: blur(8px);
+    justify-content: center;
+    align-items: center;
+}
+
+.lightbox-content {
+    max-width: 85%;
+    max-height: 80%;
+    object-fit: contain;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.8);
+    animation: zoomIn 0.3s ease;
+}
+
+@keyframes zoomIn {
+    from { transform: scale(0.9); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+.lightbox-close {
+    position: absolute;
+    top: 40px;
+    right: 50px;
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 40px;
+    font-weight: 300;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.lightbox-close:hover {
+    color: #ffffff;
+}
+
+/* --- RESPONSIVE ADJUSTMENTS --- */
+@media (max-width: 968px) {
+    .projects-container { width: 92%; }
+    .projects-grid { grid-template-columns: repeat(2, 1fr); gap: 25px; }
+}
+@media (max-width : 1374px ){
+    .projects-container { width: 95%; }
+    .projects-grid { grid-template-columns: 1fr; }
+    .lightbox-close { top: 20px; right: 25px; }
+}
+
+/* --- RESPONSIVE VIDEO EMBED FOR LIGHTBOX --- */
+.lightbox-media-wrapper {
+    width: 85%;
+    max-width: 1000px;
+    aspect-ratio: 16 / 9; /* Mengunci rasio video player agar tidak gepeng */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.lightbox-video {
+    width: 100%;
+    height: 100%;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.8);
+    animation: zoomIn 0.3s ease;
+}
+
+/* --- ANIMATION KEYFRAMES --- */
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeDown {
+    0% {
+        opacity: 0;
+        transform: translateY(-15px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInProject {
+    0% {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* --- RESPONSIVE MOBILE SCALING BREAKPOINTS --- */
+@media (max-width: 992px) {
+    .nav-container, .hero-content {
+        padding: 0 2rem;
+    }
+    .about-container {
+        grid-template-columns: 1fr; 
+        gap: 3rem;
+    }
+    .about-divider-wrapper {
+        display: none; 
+    }
+    .about-right {
+        padding-left: 0;
+    }
+    .about-name {
+        font-size: 2.5rem;
+    }
+    .profile-frame {
+        width: 280px;
+        height: 360px;
+    }
+    .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .nav-links {
+        display: none; 
+    }
+    .hero-title {
+        font-size: 3.5rem;
+    }
+    .branding-container {
+        flex-direction: column;
+        gap: 2.5rem;
+    }
+    .motto-text {
+        font-size: 1rem;
+        letter-spacing: 1px;
+    }
+}
+
+@media (max-width: 650px) {
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+    .projects-section {
+        padding: 4rem 2rem;
+    }
+}
+
+
+/* --- SKILLS UNIVERSE SECTION --- */
+.skills-universe-section {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    padding: 8rem 4rem;%;
+    /* Efek transisi warna bg dari gelap biru-hitam ke hijau-tua bergradasi */
+    background: linear-gradient(to bottom, #121517 0%, #222b1d 50%, #2F3826 100%);
+}
+
+.skills-global-container {
+    max-width: 1300px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.skills-main-title {
+    font-family: 'Kaushan Script', cursive;
+    font-size: 2.5rem;
+    color: #E2E8F0;
+    font-weight: 400;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-align: center; /* Tambahkan baris ini untuk membuat teks ke tengah */
+}
+
+.skills-thin-line {
+    width: 100%;
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.1);
+    margin: 2rem 0 4rem 0;
+}
+
+/* Sub-wrapper & Glow Bulatan Hijau Kiri Judul */
+.skills-sub-wrapper {
+    margin-bottom: 5rem;
+}
+
+.skills-sub-title {
+    font-family: 'Koh Santepheap', serif;
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.6);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    position: relative;
+    padding-left: 1.8rem;
+    margin-bottom: 2rem;
+    display: inline-block;
+}
+
+/* Efek Glow Bulatan Hijau #258208 */
+.skills-sub-title::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 10px;
+    height: 10px;
+    background-color: #258208;
+    border-radius: 50%;
+    box-shadow: 0 0 12px 4px #258208;
+}
+
+/* Kotak Frame Utama Luar (#161916) */
+.outer-skills-box {
+
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    padding: 3rem 2rem;
+    position: relative;
+	border: 1px solid rgba(255, 255, 255, 0.25);
+	background-color: rgba(22, 25, 22, 0.4) !important; 
+}
+
+/* --- TAMPILAN INTERAKTIF SOFTWARE SLIDER --- */
+.software-slider-viewport {
+    overflow: hidden;
+    width: 100%;
+    padding: 2rem 0;
+}
+
+.software-track {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+    transition: transform 0.4s ease;
+    width: max-content;
+}
+
+/* Box Software Dalam (#2D5D32 dengan 15% Opacity) */
+.software-card, .ai-card {
+    background-color: rgba(45, 93, 50, 0.15);
+    border: 1px solid rgba(45, 93, 50, 0.25);
+    border-radius: 16px;
+    width: 160px;
+    height: 180px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1.2rem;
+    transition: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+    cursor: pointer;
+}
+
+.sw-icon-placeholder {
+    width: 65px;
+    height: 65px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sw-icon-placeholder img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.sw-name {
+    font-family: 'Koh Santepheap', serif;
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.5);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+/* Efek Ketika Software Berada di Tengah (Active) */
+.software-card.active {
+    transform: scale(1.15);
+    background-color: rgba(45, 93, 50, 0.35);
+    border-color: #258208;
+    box-shadow: 0 0 30px rgba(37, 130, 8, 0.25);
+}
+
+.software-card.active .sw-name {
+    color: #ffffff;
+    font-weight: bold;
+}
+
+/* Tombol Panah Slider Kiri & Kanan */
+.slider-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: transparent;
+    border: none;
+    color: rgba(255, 255, 255, 0.3);
+    font-size: 1.5rem;
+    cursor: pointer;
+    z-index: 5;
+    transition: color 0.3s ease;
+}
+.slider-arrow:hover { color: #ffffff; }
+.prev-arrow { left: 1.5rem; }
+.next-arrow { right: 1.5rem; }
+
+/* --- AI SPECIALIST STYLES --- */
+.ai-grid {
+    display: flex;
+    justify-content: center;
+    gap: 2.5rem;
+}
+
+/* --- LANGUAGES DISPLAY & ANIMATED BAR --- */
+
+
+.languages-viewport {
+    overflow-x: auto;
+    scrollbar-width: none; /* Hide scrollbar for clean visual */
+}
+.languages-viewport::-webkit-scrollbar { display: none; }
+
+.languages-track {
+    display: flex;
+    gap: 2rem;
+}
+
+.lang-card {
+    background-color: rgba(45, 93, 50, 0.15);
+    border: 1px solid rgba(45, 93, 50, 0.25);
+    border-radius: 16px;
+    min-width: 240px;
+    flex: 1;
+    padding: 2.5rem 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.2rem;
+}
+
+.lang-title {
+    font-family: 'Koh Santepheap', serif;
+    font-size: 1.1rem;
+    color: #ffffff;
+    letter-spacing: 1px;
+}
+
+/* Loading/Level Bar Setup */
+.progress-bar-bg {
+    width: 100%;
+    height: 6px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 0%; /* Diisi via JS animation nanti */
+    background-color: #258208;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(37, 130, 8, 0.6);
+    transition: width 1.5s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.lang-status {
+    font-family: 'Koh Santepheap', serif;
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.4);
+    letter-spacing: 1px;
+}
+
+/* --- MORE ABOUT ME STYLES --- */
+.outer-skills-box.more-about-box {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 4rem;
+    align-items: center;
+    margin-top: 3rem;
+    
+    /* Mengubah warna latar belakang kotak ini saja menjadi 40% transparan */
+    background-color: rgba(22, 25, 22, 0.4) !important; 
+}
+
+.circle-profile-frame {
+    width: 240px;
+    height: 240px;
+    border-radius: 50%;
+    overflow: hidden;
+    background-color: #2a2f32;
+    margin: 0 auto;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.circle-profile-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.about-me-right {
+    display: flex;
+    flex-direction: column;
+}
+
+.about-me-title {
+    font-family: 'Koh Santepheap', serif;
+    font-size: 2.2rem;
+    color: #E2E8F0;
+    font-weight: 400;
+}
+
+.about-me-line {
+    width: 100%;
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.1);
+    margin: 1rem 0 1.5rem 0;
+}
+
+.about-me-desc {
+    font-family: 'Koh Santepheap', serif;
+    font-size: 0.95rem;
+    color: rgba(255, 255, 255, 0.7);
+    line-height: 1.7;
+    margin-bottom: 2rem;
+}
+
+/* Button See More dengan Warna #121201 & Glow */
+.skills-see-more-btn {
+    display: inline-block;
+    align-self: flex-start;
+    text-decoration: none;
+    font-family: 'Koh Santepheap', serif;
+    font-size: 0.85rem;
+    letter-spacing: 1.5px;
+    color: rgba(255, 255, 255, 0.9);
+    background-color: #121201;
+    padding: 0.75rem 3.5rem;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 50px;
+    transition: all 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.skills-see-more-btn:hover {
+    border-color: rgba(255, 255, 255, 0.6);
+    color: #ffffff;
+    box-shadow: 0 0 25px rgba(37, 130, 8, 0.4), 0 0 10px rgba(255, 255, 255, 0.1);
+}
+
+.about-thin-line{
+    width: 100%;
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.1);
+    margin: 2rem 0 4rem 0;
+}
+
+/* --- RESPONSIVE BREAKPOINT FOR SKILLS --- */
+@media (max-width: 992px) {
+    .more-about-box {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 2.5rem;
+    }
+    .skills-see-more-btn {
+        align-self: center;
+    }
+    .skills-universe-section {
+        padding: 6rem 2rem;
+    }
+}
+
+/* Container Utama */
+.assistive-touch-container {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    opacity: 0; /* Sembunyikan di awal */
+    pointer-events: none;
+    transition: opacity 0.4s ease, transform 0.4s ease;
+    transform: translateY(20px);
+}
+
+/* Muncul saat scroll down */
+.assistive-touch-container.visible {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateY(0);
+}
+
+/* Tombol Utama Bulat */
+.assistive-main-trigger {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    background-color: rgba(30, 30, 30, 0.75);
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.assistive-main-trigger:hover {
+    background-color: rgba(45, 45, 45, 0.9);
+}
+
+/* Lingkaran Dalam ala iOS */
+.inner-circle {
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.35);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    transition: transform 0.3s ease;
+}
+
+/* Container untuk item menu pintasan */
+.assistive-menu-items {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(15px) scale(0.8);
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+/* Ketika menu utama di-klik aktif */
+.assistive-touch-container.open .assistive-menu-items {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateY(0) scale(1);
+}
+
+.assistive-touch-container.open .inner-circle {
+    transform: scale(0.8);
+    background-color: rgba(255, 255, 255, 0.6);
+}
+
+/* Tombol-tombol menu kecil */
+.menu-item {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background-color: rgba(22, 25, 22, 0.9);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    color: #E2E8F0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-size: 1.1rem;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    transition: all 0.2s ease;
+}
+
+.menu-item:hover {
+    background-color: #ffffff;
+    color: #161916;
+    transform: scale(1.08);
+}
+
+.to-top-btn {
+    font-family: inherit;
+}
+
+
+/* --- Outer Hero Wrapper --- */
+.about-me-hero-container {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    font-family: 'Koh Santepheap', sans-serif;
+    line-height: normal;
+}
+
+/* --- Outer Hero Wrapper --- */
+.about-me-hero-container {
+    position: relative;
+    /* Force the section to span the complete screen edge-to-edge */
+    width: 100vw; 
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+    
+    overflow: hidden;
+    font-family: 'Koh Santepheap', sans-serif;
+    line-height: normal;
+}
+
+/* --- Base Image Background (Stretches across the full screen natively) --- */
+.hero-bg-image {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+/* --- Absolute Layer Overlay --- */
+.hero-content-bounds {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    
+    /* Creates safe space margins inside your screen width */
+    padding: 0 10%; 
+    
+    /* Flexbox settings to pull the card to the right side and center vertically */
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    box-sizing: border-box;
+}
+
+/* --- Floating Right Info Box (#151918 at 47% opacity) --- */
+.bio-overlay-box {
+    width: 100%;
+	margin-top: 60px;
+    max-width: 420px; /* Width constraints matching Figma image proportions */
+    background-color: rgba(21, 25, 24, 0.47); 
+    border-radius: 16px;
+    padding: 2.5rem;
+    color: #ffffff;
+    box-sizing: border-box;
+    
+    /* Drop Shadow / Glow (#2F3826) */
+    box-shadow: 0 10px 35px rgba(47, 56, 38, 0.5), 
+                0 0 20px rgba(47, 56, 38, 0.3);
+}
+
+/* --- Typography Formatting --- */
+.bio-greeting {
+    display: block;
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.bio-sub {
+    display: block;
+    font-size: 1.1rem;
+    color: rgba(255, 255, 255, 0.8);
+    margin-top: 0.2rem;
+}
+
+.bio-name {
+    font-size: 2.2rem;
+	font-family: 'Kaushan Script', cursive;
+    font-weight: 400; 
+    line-height: 1.2;
+    margin: 1.3rem 0 2rem 0;
+    color: #ffffff;
+}
+
+.bio-description {
+    font-size: 0.85rem;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.75);
+    margin-bottom: 2rem;
+}
+
+.bio-description p {
+    margin-bottom: 1rem;
+}
+
+/* --- Social Circles Container --- */
+.socials-row {
+    display: flex;
+    gap: 1rem;
+}
+
+.social-circle-icon {
+    width: 40px;
+    height: 40px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    background-color: black; 
+    transition: all 0.3s ease;
+    cursor: pointer;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* --- Hover State Effects --- */
+.social-circle-icon:hover {
+    background-color: black;
+    transform: translateY(-2px);
+}
+
+/* --- Mobile Responsiveness fallback --- */
+@media (max-width: 850px) {
+    .about-me-hero-container {
+        width: 100%;
+        margin-left: 0;
+        margin-right: 0;
+        left: 0;
+        right: 0;
+    }
+    .hero-content-bounds {
+        position: relative;
+        left: 0;
+        transform: none;
+        padding: 2rem 1.5rem;
+        background: #151918;
+    }
+    .bio-overlay-box {
+        max-width: 100%;
+        background: transparent;
+        box-shadow: none;
+        padding: 0;
+    }
+}
+
+/* ==========================================================================
+   TRUE FIGMA GRADIENT CONTROLS FOR FIRST CODE STRUCTURE
+   ========================================================================== */
+.resume-master-container {
+    /* Transitions perfectly from grey-black down to the figma forest green shade */
+    background: linear-gradient(to bottom, #131619 0%, #1a1f17 40%, #2F3826 100%) !important;
+    width: 100vw;
+    position: relative;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+    padding: 120px 0;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+    font-family: 'Koh Santepheap', sans-serif;
+    overflow-x: hidden;
+}
+
+/* Structural blocks alignment */
+.resume-section-block {
+    max-width: 1100px;
+    margin: 0 auto;
+    width: 90%;
+}
+
+.resume-section-title {
+    font-size: 2.4rem;
+    font-weight: 400;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: #ffffff;
+    text-align: center;
+    margin: 0;
+	font-family: 'Kaushan Script', cursive;
+}
+
+.resume-thin-line {
+    width: 100%;
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.1);
+    margin: 1.5rem auto 3.5rem auto;
+}
+
+/* Translucent Outer Boxes (#161916 at 33% Opacity with White Stroke) */
+.resume-outer-box {
+    background-color: rgba(22, 25, 22, 0.33) !important; 
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 16px;
+    padding: 3.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+}
+
+.resume-outer-box.clear-padding {
+    padding: 2rem;
+}
+
+/* List details layout structure */
+.resume-list-item {
+    display: flex;
+    gap: 2rem;
+    position: relative;
+}
+
+/* Blurred Green Bullets (#258208 with soft glow) */
+.glowing-green-bullet {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: #258208;
+    margin-top: 0.6rem;
+    flex-shrink: 0;
+    box-shadow: 0 0 15px #258208, 0 0 30px #258208;
+}
+
+.resume-item-content {
+    display: flex;
+    flex-direction: column;
+}
+
+.resume-item-content h3 {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #E2E8F0;
+    margin-bottom: 0.3rem;
+}
+
+.resume-item-content h4 {
+    font-size: 1.05rem;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: 0.3rem;
+}
+
+.resume-item-date {
+    display: inline-block;
+    font-size: 0.85rem;
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.45);
+    margin-bottom: 1rem;
+}
+
+.resume-item-content p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.7);
+    margin: 0;
+}
+
+/* Horizontal Scroll Viewports */
+.horizontal-carousel-viewport {
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    width: 100%;
+    scrollbar-width: none;
+}
+
+.horizontal-carousel-viewport::-webkit-scrollbar {
+    display: none;
+}
+
+.carousel-track {
+    display: flex;
+    gap: 1.5rem;
+    width: max-content;
+    padding: 0.5rem;
+}
+
+.carousel-track.gap-variant {
+    gap: 2rem;
+}
+
+/* Cards configurations */
+.award-card-inner {
+    width: calc((1100px - 4rem - 3rem) / 2);
+    height: 200px;
+    background-color: rgba(22, 25, 22, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    scroll-snap-align: start;
+    flex-shrink: 0;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.award-img-preview {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.award-card-hover-overlay {
+    position: absolute;
+    bottom: 0; left: 0; width: 100%;
+    background: linear-gradient(to top, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0) 100%);
+    padding: 2rem 1.5rem 1rem 1.5rem;
+    display: flex;
+    align-items: flex-end;
+}
+
+.award-title {
+    font-size: 1.05rem;
+    letter-spacing: 2px;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.hobby-card-inner {
+    width: calc((1100px - 4rem - 4rem) / 3);
+    height: 380px;
+    background-color: rgba(22, 25, 22, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 14px;
+    padding: 1.2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    scroll-snap-align: start;
+    flex-shrink: 0;
+}
+
+.hobby-card-inner img {
+    width: 100%;
+    height: 82%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.hobby-card-name {
+    font-size: 0.95rem;
+    align-self: center;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.8);
+    letter-spacing: 2px;
+}
+
+/* Lightbox Modal Structure */
+.award-lightbox {
+    display: none;
+    position: fixed;
+    z-index: 100000;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background-color: rgba(10, 12, 15, 0.96);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    justify-content: center;
+    align-items: center;
+}
+
+.lightbox-expanded-img {
+    max-width: 85%;
+    max-height: 80vh;
+    object-fit: contain;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.8);
+    animation: scaleEffect 0.25s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+@keyframes scaleEffect {
+    from { transform: scale(0.92); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+.lightbox-close-trigger {
+    position: absolute;
+    top: 40px; right: 50px;
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 45px;
+    font-weight: 200;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.lightbox-close-trigger:hover {
+    color: #ffffff;
+}
+
+/* Responsive Queries */
+@media (max-width: 1150px) {
+    .award-card-inner { width: 360px; }
+    .hobby-card-inner { width: 280px; }
+}
+
+@media (max-width: 768px) {
+    .resume-master-container { padding: 60px 0; gap: 50px; }
+    .resume-outer-box { padding: 2rem; gap: 2.5rem; }
+    .resume-outer-box.clear-padding { padding: 1.5rem; }
+    .resume-list-item { gap: 1.2rem; }
+    .resume-section-title { font-size: 1.9rem; }
+    .award-card-inner { width: 290px; height: 170px; }
+    .hobby-card-inner { width: 240px; height: 330px; }
+}
+
+.project-name a.project-link-anchor {
+    color: inherit;            /* Seamless text matching */
+    text-decoration: none;     /* Clears harsh line styles */
+    transition: opacity 0.2s ease;
+    display: inline-block;
+}
+
+.project-name a.project-link-anchor:hover {
+    text-decoration: underline; /* Clear interface response */
+    opacity: 0.85;
+}
+
+/* ==========================================================================
+   CONTACT SECTION STYLING
+   ========================================================================== */
+.contact-section {
+    padding: 80px 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+    font-family: 'Koh Santepheap', sans-serif;
+}
+
+.contact-title {
+    font-size: 2.5rem;
+    font-weight: 400;
+    letter-spacing: 2px;
+    color: #ffffff;
+	font-family: 'Koh Santepheap', sans-serif;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+/* Thin separator line under section title */
+.contact-separator {
+    width: 100%;
+    height: 1px;
+    background: rgba(255, 255, 255, 0.15);
+    margin: 0 auto 50px auto;
+}
+
+/* Outer box container with fine low-opacity white stroke */
+.contact-card-box {
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 8px;
+    padding: 60px 40px;
+    max-width: 850px;
+    margin: 0 auto;
+    background: transparent;
+}
+
+.contact-form {
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 45px; /* Spacious separation between row inputs */
+}
+
+/* Form Group Positioning for Floating Label Effect */
+.form-group {
+    position: relative;
+    width: 100%;
+}
+
+/* Base input field adjustments */
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 10px 0;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    color: #ffffff;
+    font-size: 1.1rem;
+    outline: none;
+    transition: border-color 0.3s ease;
+    text-align: center;
+    font-family: inherit;
+    resize: none;
+}
+
+/* Interactive baseline state hook */
+.form-group input:focus,
+.form-group textarea:focus {
+    border-bottom-color: rgba(255, 255, 255, 0.7);
+}
+
+/* Centered Form Input Labels */
+.form-group label {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: rgba(255, 255, 255, 0.4);
+    font-size: 1.1rem;
+    pointer-events: none;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+/* Keep textareas labels centered correctly vertically */
+.form-group textarea ~ label {
+    top: 20px;
+}
+
+/* Floating logic: Labels shift up when input is focused or not empty */
+.form-group input:focus ~ label,
+.form-group input:not(:placeholder-shown) ~ label,
+.form-group textarea:focus ~ label,
+.form-group textarea:not(:placeholder-shown) ~ label {
+    top: -12px;
+    left: 50%;
+    transform: translate(-50%, 0);
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.8);
+    letter-spacing: 1px;
+}
+
+/* Minimalist pill submit button */
+.form-submit-container {
+    margin-top: 15px;
+}
+
+.submit-btn {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    color: #ffffff;
+    padding: 10px 32px;
+    font-size: 0.9rem;
+    letter-spacing: 2px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: 'Koh Santepheap', sans-serif;
+}
+
+.submit-btn:hover {
+    background: #ffffff;
+    color: #121212; /* Dark interior contrast switch on hover */
+    border-color: #ffffff;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+}
+
+/* ==========================================================================
+   PORTFOLIO FOOTER STYLING
+   ========================================================================== */
+.portfolio-footer {
+    background: #0d0d0d; /* Deep dark profile theme palette default */
+    padding: 60px 20px 40px 20px;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px; /* Uniform vertical spacing stack */
+}
+
+/* --- LOGO WRAP & BACKDROP GLOW EFFECT --- */
+.footer-logo-wrap {
+    position: relative;
+    display: inline-block;
+    padding: 10px;
+}
+
+/* High-fidelity ambient circular drop filter simulation */
+.logo-glow-effect {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 110px;
+    height: 80px;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.12) 0%, rgba(255, 255, 255, 0) 70%);
+    pointer-events: none;
+    z-index: 1;
+}
+
+.footer-logo-img {
+    height: auto;
+    width: 30px; /* Tweak size scaling constraint to fit layout proportions */
+    position: relative;
+    z-index: 2;
+    display: block;
+}
+
+/* --- LINKABLE SOCIAL ICON CIRCLES --- */
+.footer-social-grid {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px; /* Spacing between circles */
+}
+
+.social-circle-link {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.25); /* Muted gray-white fill from your screenshot */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+/* Constrain the social media image file inside the circle wrapper */
+.social-icon-img {
+    width: 20px;  /* Adjust this size so your icon image looks balanced inside the circle */
+    height: 20px;
+    object-fit: contain; /* Keeps the icon proportions intact without squishing */
+    display: block;
+}
+
+/* Smooth hover interaction response */
+.social-circle-link:hover {
+    background: #ffffff; 
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(255, 255, 255, 0.15);
+}
+/* --- COPYRIGHT FOOTER SECTION --- */
+.footer-copyright {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.footer-copyright p {
+    color: rgba(255, 255, 255, 0.45); /* Subtle tone depth drop */
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+    font-weight: 300;
+	font-family: 'Koh Santepheap', sans-serif;
+    margin: 0;
+}
+
+.footer-copyright strong {
+    color: rgba(255, 255, 255, 0.75); /* Higher emphasis weight highlight for name matching mock */
+    font-weight: 600;
+	font-family: 'Koh Santepheap', sans-serif;
+}
+
+.social-circle-link {
+    display: inline-flex !important; /* Ensures the click target has physical width/height */
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 9999 !important; /* Forces it to stay on top of any invisible layers */
+    cursor: pointer !important; /* Forces the hand icon to appear */
+}
+
+.social-icon-img {
+    pointer-events: none; /* Prevents the image from blocking the <a> tag's click event */
+}

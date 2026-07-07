@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aysha Farihah | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Koh+Santepheap:wght@400;700&family=Paprika&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/mainpage.css">
+</head>
+<body>
+
+	<div class="assistive-touch-container" id="assistiveTouch">
+  <div class="assistive-menu-items">
+    <a href="#about-me" class="menu-item" title="About Me">👤</a>
+    <a href="#projects" class="menu-item" title="My Projects">💼</a>
+    <a href="#contact" class="menu-item" title="Contact">📞</a>
+    <button onclick="scrollToTop()" class="menu-item to-top-btn" title="Back to Top">▲</button>
+</div>
+    
+    <button class="assistive-main-trigger" aria-label="Toggle Menu">
+        <div class="inner-circle"></div>
+    </button>
+</div>
+	
+<div class="grain-overlay"></div> 
+  <section class="hero-section">
+    <nav class="navbar">
+        <div class="nav-container">
+            <img src="img/main/y.png" alt="AY Logo" class="nav-logo">
+        <div class="nav-links">
+    <a href="#about-me" class="nav-btn">ABOUT ME</a>
+    <a href="#projects" class="nav-btn">MY PROJECTS</a>
+    <a href="#contact" class="nav-btn">CONTACT</a>
+</div>
+        </div>
+        <div class="nav-divider"></div>
+    </nav>
+
+    <div class="hero-content">
+        <h4 class="hero-sub">HELLO. I AM</h4>
+        <h1 class="hero-title">AYSHA<br>FARIHAH</h1>
+        <a href="https://www.youtube.com" class="hire-btn">WATCH MY PORTFOLIO VIDEO</a>
+    </div>
+</section>
+
+	
+<section class="branding-section">
+    <div class="branding-container">
+        <div class="motto-text">BE KIND, BE MIND</div>
+        <div class="logo-glow-wrapper">
+            <div class="glow-effect"></div>
+            <img src="img/main/y.png" alt="AY Emblem Logo" class="center-logo">
+        </div>
+        <div class="motto-text">BE KIND, BE MIND</div>
+    </div>
+</section>
+	
+
+<section class="projects-section" id="projects">
+  <main class="projects-container">
+        <h1 class="main-title">MY PROJECTS</h1>
+        <div class="title-thin-line"></div>
+
+        <div class="filter-wrapper">
+            <button class="filter-btn active" data-category="illustration">ILLUSTRATION</button>
+            <button class="filter-btn" data-category="animation">ANIMATION & 3D</button>
+            <button class="filter-btn" data-category="video">VIDEO EDITING</button>
+            <button class="filter-btn" data-category="script">SCRIPTWRITING</button>
+            <button class="filter-btn" data-category="graphic">GRAPHIC DESIGN</button>
+            <button class="filter-btn" data-category="photography">PHOTOGRAPHY</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid"></div>
+    </main>
+
+<div class="lightbox" id="lightboxPortal">
+    <span class="lightbox-close">&times;</span>
+    <div class="lightbox-media-wrapper" id="lightboxMediaWrapper"></div>
+</div>
+	
+	</section>
+	
+<section class="skills-universe-section scroll-reveal">
+    <div class="skills-global-container">
+        <h2 class="skills-main-title">My Skills</h2>
+        <div class="skills-thin-line"></div>
+
+        <div class="skills-sub-wrapper">
+            <h3 class="skills-sub-title font-glow-trigger">Software I Use</h3>
+            <div class="outer-skills-box">
+                <button class="slider-arrow prev-arrow">&#10094;</button>
+                
+    
+                <div class="software-slider-viewport">
+                    <div class="software-track">
+                        <div class="software-card">
+                            <div class="sw-icon-placeholder"><img src="img/main/ug.png" alt="Unreal"></div>
+                            <span class="sw-name">Unreal Engine</span>
+                        </div>
+                        <div class="software-card">
+                            <div class="sw-icon-placeholder"><img src="img/main/dw.png" alt="Final Draft"></div>
+                            <span class="sw-name">DREAMWEAVER</span>
+                        </div>
+                        <div class="software-card active">
+                            <div class="sw-icon-placeholder"><img src="img/main/ae.png" alt="Blender"></div>
+                            <span class="sw-name">AFTER EFFECTS</span>
+                        </div>
+                        <div class="software-card">
+                            <div class="sw-icon-placeholder"><img src="img/main/ps.png" alt="Figma"></div>
+                            <span class="sw-name">PHOTOSHOP</span>
+                        </div>
+                        <div class="software-card">
+                            <div class="sw-icon-placeholder"><img src="img/main/ills.png" alt="Illustrator"></div>
+                            <span class="sw-name">Illustrator</span>
+                        </div>
+						                        <div class="software-card">
+                            <div class="sw-icon-placeholder"><img src="img/main/figma.png" alt="Figma"></div>
+                            <span class="sw-name">FIGMA</span>
+                        </div>
+                        <div class="software-card">
+                            <div class="sw-icon-placeholder"><img src="img/main/fd.png" alt="Illustrator"></div>
+                            <span class="sw-name">FINAL DRAFT</span>
+                        </div>
+						                        <div class="software-card">
+                            <div class="sw-icon-placeholder"><img src="img/main/blender.png" alt="Figma"></div>
+                            <span class="sw-name">BLENDER</span>
+                        </div>
+                        <div class="software-card">
+                            <div class="sw-icon-placeholder"><img src="img/main/capcut.png" alt="Illustrator"></div>
+                            <span class="sw-name">CAPCUT</span>
+                        </div>
+						                        <div class="software-card">
+                            <div class="sw-icon-placeholder"><img src="img/main/canva.png" alt="Figma"></div>
+                            <span class="sw-name">CANVA</span>
+                        </div>
+                        <div class="software-card">
+                            <div class="sw-icon-placeholder"><img src="img/main/pr.png" alt="Illustrator"></div>
+                            <span class="sw-name">PREMIERE PRO</span>
+                        </div>
+						                        <div class="software-card">
+                            <div class="sw-icon-placeholder"><img src="img/main/3dsmax.png" alt="Figma"></div>
+                            <span class="sw-name">3DS MAX</span>
+                        </div>
+                        <div class="software-card">
+                            <div class="sw-icon-placeholder"><img src="img/main/flash.png" alt="Illustrator"></div>
+                            <span class="sw-name">MACROMEDIA FLASH</span>
+                        </div>
+                        </div>
+                </div>
+
+                <button class="slider-arrow next-arrow">&#10095;</button>
+            </div>
+        </div>
+
+        <div class="skills-sub-wrapper">
+            <h3 class="skills-sub-title font-glow-trigger">AI Specialist</h3>
+            <div class="outer-skills-box ai-grid">
+                <div class="ai-card">
+                    <div class="sw-icon-placeholder"><img src="img/main/whisk.jpg" alt="Whisk"></div>
+                    <span class="sw-name">google Whisk</span>
+                </div>
+                <div class="ai-card">
+                    <div class="sw-icon-placeholder"><img src="img/main/chatgpt.jpg" alt="ChatGPT"></div>
+                    <span class="sw-name">ChatGPT pro</span>
+                </div>
+                <div class="ai-card">
+                    <div class="sw-icon-placeholder"><img src="img/main/gemini.png" alt="Gemini"></div>
+                    <span class="sw-name">Gemini pro</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="skills-sub-wrapper">
+            <h3 class="skills-sub-title font-glow-trigger">Languages</h3>
+            <div class="outer-skills-box languages-viewport">
+                <div class="languages-track">
+                    <div class="lang-card">
+                        <span class="lang-title">Malay</span>
+                        <div class="progress-bar-bg">
+                            <div class="progress-fill" data-level="100%"></div>
+                        </div>
+                        <span class="lang-status">( FLUENT )</span>
+                    </div>
+                    <div class="lang-card">
+                        <span class="lang-title">English</span>
+                        <div class="progress-bar-bg">
+                            <div class="progress-fill" data-level="100%"></div>
+                        </div>
+                        <span class="lang-status">( FLUENT )</span>
+                    </div>
+                    <div class="lang-card">
+                        <span class="lang-title">Korean</span>
+                        <div class="progress-bar-bg">
+                            <div class="progress-fill" data-level="65%"></div>
+                        </div>
+                        <span class="lang-status">( INTERMEDIATE )</span>
+                    </div>
+                    <div class="lang-card">
+                        <span class="lang-title">Thailand</span>
+                        <div class="progress-bar-bg">
+                            <div class="progress-fill" data-level="85%"></div>
+                        </div>
+                        <span class="lang-status">( ADVANCED )</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+	</div>
+		</section>
+<section id="about-me" class="about-me-hero-container">
+    <img src="img/main/bg1.png" alt="Nurul Aysha Farihah" class="hero-bg-image">
+    
+    <div class="hero-content-bounds">
+        <div class="bio-overlay-box">
+            <span class="bio-greeting">HELLO EVERYONE !</span>
+            <span class="bio-sub">I AM</span>
+            <h2 class="bio-name">NURUL AYSHA FARIHAH</h2>
+            
+            <div class="bio-description">
+                <p>I’m a passionate Multimedia Creator specializing in bringing ideas to life through motion and visual storytelling. With a diverse skillset spanning Animation, Video Editing, Graphic Design, and Scriptwriting. I blend technical execution with creative concepts to deliver engaging digital content.</p>
+                <p>Whether it's crafting dynamic motion graphics or building immersive narrative visuals. I thrive on turning complex briefs into polished, high-quality projects. Let's create something impactful together!</p>
+            </div>
+
+          <div class="socials-row">
+    <a href="https://www.instagram.com/feedsofsha?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="social-circle-icon" aria-label="Instagram">
+        <img src="img/main/insta.png" alt="Instagram" style="width: 60%; height: 60%; object-fit: contain;">
+    </a>
+    
+    <a href="https://www.linkedin.com/in/aysha-farihah-3a991a361/" target="_blank" class="social-circle-icon" aria-label="LinkedIn">
+        <img src="img/main/linkedin.png" alt="LinkedIn" style="width: 60%; height: 60%; object-fit: contain;">
+    </a>
+    
+    <a href="http://www.youtube.com/@aichaaaaa333" target="_blank" class="social-circle-icon" aria-label="YouTube">
+        <img src="img/main/yt.png" alt="YouTube" style="width: 60%; height: 60%; object-fit: contain;">
+    </a>
+    
+   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=moasyjn@gmail.com" class="social-circle-icon" target="_blank" aria-label="Email">
+    <img src="img/main/gmail.png" alt="Email" class="social-icon-img">
+</a>
+</div>
+
+        </div>
+    </div>
+</section>
+		
+	<section class="resume-master-container">
+
+    <div class="resume-section-block">
+        <h2 class="resume-section-title">EDUCATION</h2>
+        <div class="resume-thin-line"></div>
+        
+        <div class="resume-outer-box">
+            <div class="resume-list-item">
+                <div class="glowing-green-bullet"></div>
+                <div class="resume-item-content">
+                    <h3>Diploma in Digital Media Communication Technology (Dean List semester 1-3) </h3>
+                    <h4>UiTM Alor Gajah </h4>
+                    <span class="resume-item-date">2024 – Current</span>
+                    <p>Specialized in how digital media communication involves a blend of skill. Relevant coursework: multimedia production, web design, social media management, and digital marketing.</p>
+                </div>
+            </div>
+            
+            <div class="resume-list-item">
+                <div class="glowing-green-bullet"></div>
+                <div class="resume-item-content">
+                    <h3>Sijil Pelajaran Malaysia (8As)</h3>
+                    <h4>SMK Ayer Keroh</h4>
+                    <span class="resume-item-date">2019 – 2023/2024</span>
+                    <p>Taking subjects in Multimedia Production, and Art.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="resume-section-block">
+        <h2 class="resume-section-title">AWARD/ACHIEVEMENT</h2>
+        <div class="resume-thin-line"></div>
+        
+        <div class="resume-outer-box clear-padding">
+            <div class="horizontal-carousel-viewport">
+                <div class="carousel-track">
+                    <div class="award-card-inner" onclick="openAwardLightbox('img/main/award1.png')">
+                        <img src="img/main/award1.png" alt="MIIEX2026 Gold Award" class="award-img-preview">
+                        <div class="award-card-hover-overlay">
+                            <span class="award-title">MIIEX2026 (GOLD)</span>
+                        </div>
+                    </div>
+                    <div class="award-card-inner" onclick="openAwardLightbox('img/main/mdec.png')">
+                        <img src="img/main/mdec.png" alt="ENT Award" class="award-img-preview">
+                        <div class="award-card-hover-overlay">
+                            <span class="award-title">MDEC</span>
+                        </div>
+                    </div>
+                    <div class="award-card-inner" >
+                        <div class="award-card-hover-overlay">
+                            <span class="award-title">DEAN LIST SEMESTER 1-3</span>
+                        </div>
+                    </div>
+                  
+                
+                  
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="resume-section-block">
+        <h2 class="resume-section-title">WORK EXPERIENCE</h2>
+        <div class="resume-thin-line"></div>
+        
+        <div class="resume-outer-box">
+            <div class="resume-list-item">
+                <div class="glowing-green-bullet"></div>
+                <div class="resume-item-content">
+                    <h3>Part-Time Worker</h3>
+                    <h4>Melaka Butterfly & Reptile Sanctuary </h4>
+                    <span class="resume-item-date">Temporary Placement</span>
+                    <p>Confident in speaking with others and communicating clearly within a group.</p>
+                </div>
+            </div>
+            
+            <div class="resume-list-item">
+                <div class="glowing-green-bullet"></div>
+                <div class="resume-item-content">
+                    <h3>Freelance Photographer & Graphic Design</h3>
+                    <p>Fulfill my free time whenever semester break arrived.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="resume-section-block">
+        <h2 class="resume-section-title">EXTRA CURRICULAR</h2>
+        <div class="resume-thin-line"></div>
+        
+        <div class="resume-outer-box">
+            <div class="resume-list-item">
+                <div class="glowing-green-bullet"></div>
+                <div class="resume-item-content">
+                    <h3>Pengawas pusat Sumber</h3>
+                    <h4>Smk Ayer Keroh</h4>
+                    <p>Responsible, organized, and detail-oriented, while also improving my communication.</p>
+                </div>
+            </div>
+            
+            <div class="resume-list-item">
+                <div class="glowing-green-bullet"></div>
+                <div class="resume-item-content">
+                    <h3>Publicity Bureau ( Senior Crew )</h3>
+                    <h4>Beta Fiesta 2.0, UiTM Alor Gajah </h4>
+                    <p>I gained valuable experience as a senior crew member, where I developed strong communication and teamwork skills through hands-on collaboration with my peers.</p>
+                </div>
+            </div>
+            
+            <div class="resume-list-item">
+                <div class="glowing-green-bullet"></div>
+                <div class="resume-item-content">
+                    <h3>Registration Bureau ( Junior Crew )</h3>
+                    <h4>Tetrabit 2025, UiTM Alor Gajah </h4>
+                    <p>I gained valuable experience as a junior crew member, where I developed strong communication and teamwork skills through hands-on collaboration with my peers.</p>
+                </div>
+            </div>
+			  <div class="resume-list-item">
+                <div class="glowing-green-bullet"></div>
+                <div class="resume-item-content">
+                    <h3>Participant</h3>
+                    <h4>Digital Storytelling Animation 2022 </h4>
+                    <p>I got new knowledges about animations and learn how to communicate professionally with teammates</p>
+                </div>
+            </div>
+			
+			  <div class="resume-list-item">
+                <div class="glowing-green-bullet"></div>
+                <div class="resume-item-content">
+                    <h3> Reporter </h3>
+                    <h4>Sport Day, SMK Ayer Keroh (2022) </h4>
+                    <p>I gained confidence by interviewing random person and talking in front of the camera.</p>
+                </div>
+            </div>
+			
+        </div>
+    </div>
+
+    <div class="resume-section-block">
+        <h2 class="resume-section-title">HOBBY / INTEREST</h2>
+        <div class="resume-thin-line"></div>
+        
+        <div class="resume-outer-box clear-padding">
+            <div class="horizontal-carousel-viewport">
+                <div class="carousel-track gap-variant">
+                    <div class="hobby-card-inner">
+                        <img src="img/main/hobby2.JPG" alt="Photography">
+                        <span class="hobby-card-name">PHOTOGRAPHY</span>
+                    </div>
+                    <div class="hobby-card-inner">
+                        <img src="img/main/hobby3.JPG" alt="Music">
+                        <span class="hobby-card-name">MUSIC</span>
+                    </div>
+                    <div class="hobby-card-inner">
+                        <img src="img/main/hobby1.JPG" alt="Story">
+                        <span class="hobby-card-name">STORY</span>
+                    </div>
+                    <div class="hobby-card-inner">
+                        <img src="img/main/hobby5.JPG" alt="Hobby 4">
+                        <span class="hobby-card-name">LEARN NEW LANGUAGE</span>
+                    </div>
+                    <div class="hobby-card-inner">
+                        <img src="img/main/hobby4.JPG" alt="Hobby 5">
+                        <span class="hobby-card-name">GAMING</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div id="awardLightboxModal" class="award-lightbox" onclick="closeAwardLightbox()">
+    <span class="lightbox-close-trigger">&times;</span>
+    <img class="lightbox-expanded-img" alt="shsh" id="lightboxTargetImg">
+</div>
+		
+	<section id="contact" class="contact-section scroll-reveal">
+    <h2 class="contact-title">LET'S GET IN TOUCH !</h2>
+    <div class="contact-separator"></div>
+
+ <div class="contact-card-box">
+    <form action="https://formspree.io/f/xvzjyvrk" method="POST" class="contact-form">
+        
+        <div class="form-group">
+            <input type="text" name="name" id="fullName" required placeholder=" ">
+            <label for="fullName">Full Name</label>
+            <div class="input-line"></div>
+        </div>
+
+        <div class="form-group">
+            <input type="email" name="_replyto" id="email" required placeholder=" ">
+            <label for="email">E-Mail</label>
+            <div class="input-line"></div>
+        </div>
+
+        <div class="form-group">
+            <textarea name="message" id="message" rows="1" required placeholder=" "></textarea>
+            <label for="message">Message</label>
+            <div class="input-line"></div>
+        </div>
+
+        <div class="form-submit-container">
+            <button type="submit" class="submit-btn">CONTACT ME</button>
+        </div>
+    </form>
+</div>
+</section>
+	
+	<footer class="portfolio-footer">
+    <div class="footer-container">
+        
+        <div class="footer-logo-wrap">
+            <div class="logo-glow-effect"></div>
+            <img src="img/main/y.png" alt="AY Logo" class="footer-logo-img">
+        </div>
+		
+	<div class="footer-social-grid">
+    <a href="http://www.youtube.com/@aichaaaaa333" target="_blank" rel="noopener noreferrer" class="social-circle-link" aria-label="Behance">
+        <img src="img/main/yt.png" alt="Behance" class="social-icon-img">
+    </a>
+    
+    <a href="https://www.instagram.com/feedsofsha?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer" class="social-circle-link" aria-label="Instagram">
+        <img src="img/main/insta.png" alt="Instagram" class="social-icon-img">
+    </a>
+    
+    <a href="https://www.linkedin.com/in/aysha-farihah-3a991a361/" target="_blank" rel="noopener noreferrer" class="social-circle-link" aria-label="LinkedIn">
+        <img src="img/main/linkedin.png" alt="LinkedIn" class="social-icon-img">
+    </a>
+    
+   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=moasyjn@gmail.com" class="social-circle-link" target="_blank" aria-label="Email">
+    <img src="img/main/gmail.png" alt="Email" class="social-icon-img">
+</a>
+</div>
+	
+	<div class="footer-copyright">
+            <p>&copy; 2026 <strong>Aysha</strong> All Rights Reserved.</p>
+        </div>
+		</div>
+   
+</footer>
+
+	 <script src="js/mainpage.js"></script>
+</body>
+</html>
